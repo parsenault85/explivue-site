@@ -24,7 +24,7 @@ nav a.btn{border:0;color:var(--marine);padding:12px 22px}
 @media(max-width:760px){header .wrap{padding-top:12px;padding-bottom:6px}header .logo img{height:38px}nav{margin-left:0;width:100%;gap:0 18px}nav a{padding:9px 0}nav a.btn{display:none}html{scroll-padding-top:120px}}
 
 .banniere{position:relative;min-height:min(78vh,600px);display:flex;align-items:center;color:#fff;background:var(--marine);overflow:hidden}
-.banniere .image{position:absolute;right:0;top:0;height:100%;width:min(62%,900px);background:url(img/ecluse.jpg) left center/cover no-repeat}
+.banniere .image{position:absolute;right:0;top:0;height:100%;width:min(62%,900px);background:url(img/ecluse.webp) left center/cover no-repeat}
 .banniere .image::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--marine),rgba(1,21,48,0) 24%)}
 .banniere .wrap{position:relative;width:100%;padding-top:64px;padding-bottom:64px}
 .banniere .texte{max-width:500px}
@@ -32,7 +32,7 @@ nav a.btn{border:0;color:var(--marine);padding:12px 22px}
 .banniere h1 i{font-style:normal;color:var(--jaune)}
 .banniere p{font-size:19px;margin:0 0 26px}
 .boutons{display:flex;flex-wrap:wrap;gap:10px}
-@media(max-width:900px){.banniere{display:block;min-height:0}.banniere .image{position:relative;width:100%;height:auto;aspect-ratio:16/10;background-position:center}.banniere .image::after{background:linear-gradient(180deg,rgba(1,21,48,0) 60%,var(--marine))}.banniere .wrap{padding-top:20px;padding-bottom:44px}}
+@media(max-width:900px){.banniere{display:block;min-height:0}.banniere .image{background-image:url(img/ecluse-800.webp);position:relative;width:100%;height:auto;aspect-ratio:16/10;background-position:center}.banniere .image::after{background:linear-gradient(180deg,rgba(1,21,48,0) 60%,var(--marine))}.banniere .wrap{padding-top:20px;padding-bottom:44px}}
 .banniere.petite{min-height:clamp(180px,28vh,260px);display:flex;align-items:flex-end}
 .banniere.petite .wrap{padding-top:64px;padding-bottom:36px}
 .banniere.petite h1{margin:0;font-size:clamp(32px,5vw,48px)}
@@ -77,7 +77,7 @@ footer a{color:#fff;text-decoration:none}
 footer a:hover{text-decoration:underline}
 footer p{margin:0 0 8px}
 footer ul{list-style:none;margin:0;padding:0}
-footer li{padding:3px 0}
+footer li a{display:inline-block;padding:5px 0}
 footer .bas{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.18);padding-top:18px;color:#a9b7c5;font-size:14px}
 .tuiles.cinq{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
 .questions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px 40px;margin-top:24px}
@@ -90,4 +90,5 @@ footer .bas{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.18);padding-
 #consent a{color:var(--marine)}
 #consent div{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
 #consent button{font:inherit;font-weight:600;padding:9px 18px;border:1px solid var(--marine);background:var(--marine);color:#fff;border-radius:4px;cursor:pointer}
-.lien-consent{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
+.lien-consent{background:none;border:0;padding:4px 0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
+#newton{grid-column:1/-1}

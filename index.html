@@ -18,12 +18,14 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/site.css">
+<link rel="preload" as="image" href="/img/ecluse.webp" media="(min-width:901px)" fetchpriority="high">
+<link rel="preload" as="image" href="/img/ecluse-800.webp" media="(max-width:900px)" fetchpriority="high">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://explivue.ca/#organisation", "name": "ExpliVue", "url": "https://explivue.ca/", "description": "ExpliVue explique les sciences et les mécanismes du quotidien en capsules animées, en français, pour toute la famille.", "logo": "https://explivue.ca/img/icone.png", "email": "contact@explivue.ca", "sameAs": ["https://www.youtube.com/@ExpliVue"]}, {"@type": "WebSite", "@id": "https://explivue.ca/#site", "name": "ExpliVue", "url": "https://explivue.ca/", "inLanguage": "fr-CA", "publisher": {"@id": "https://explivue.ca/#organisation"}}, {"@type": "FAQPage", "@id": "https://explivue.ca/#questions", "inLanguage": "fr-CA", "mainEntity": [{"@type": "Question", "name": "Qu’est-ce qu’ExpliVue ?", "acceptedAnswer": {"@type": "Answer", "text": "ExpliVue est une chaîne YouTube de capsules animées qui montrent comment fonctionnent les objets et les phénomènes du quotidien."}}, {"@type": "Question", "name": "À qui s’adressent les vidéos ?", "acceptedAnswer": {"@type": "Answer", "text": "À toute la famille. Les explications utilisent des mots simples et montrent un mécanisme à la fois, sans infantiliser."}}, {"@type": "Question", "name": "Comment les explications sont-elles vérifiées ?", "acceptedAnswer": {"@type": "Answer", "text": "Chaque explication est vérifiée auprès d’au moins deux organismes indépendants. Les erreurs sont corrigées visiblement."}}, {"@type": "Question", "name": "Dans quelle langue sont les vidéos ?", "acceptedAnswer": {"@type": "Answer", "text": "En français. ExpliVue veut ensuite s’ouvrir à l’anglais et à l’espagnol."}}, {"@type": "Question", "name": "Où regarder les vidéos ?", "acceptedAnswer": {"@type": "Answer", "text": "Sur la chaîne YouTube @ExpliVue, en version courte (Short) et en film, ou directement sur explivue.ca."}}]}]}</script>
 </head>
 <body>
 <a class="saut" href="#contenu">Aller au contenu</a>
 <header><div class="wrap">
-  <a class="logo" href="/"><img src="/img/explivue-horizontal.png" alt="ExpliVue, accueil" width="777" height="184"></a>
+  <a class="logo" href="/"><img src="/img/explivue-horizontal.webp" alt="ExpliVue, accueil" width="777" height="184"></a>
   <nav aria-label="Menu principal"><a href="/" aria-current="page">Accueil</a><a href="/mission.html">Mission, vision, valeurs</a><a href="/confidentialite.html">Confidentialité</a><a href="/conditions.html">Conditions</a><a class="btn" href="https://www.youtube.com/@ExpliVue">Voir la chaîne</a></nav>
 </div></header>
 <main id="contenu">
@@ -44,11 +46,11 @@
     <p class="intro">Un sujet, deux formats : un Short pour piquer la curiosité et un film pour aller au fond des choses.</p>
     <div class="duo">
       <article class="carte">
-        <div class="lecteur"><img class="logo" src="/img/icone.png" alt="" width="512" height="512"><button type="button" data-lecture="videoseries?list=UUPL0x9-TYA2f4NiPV08GGZQ" data-titre="Dernières vidéos d’ExpliVue"><span>▶ Lire les dernières vidéos</span></button></div>
+        <div class="lecteur"><img class="logo" src="/img/icone.webp" alt="" width="512" height="512" loading="lazy"><button type="button" data-lecture="videoseries?list=UUPL0x9-TYA2f4NiPV08GGZQ" data-titre="Dernières vidéos d’ExpliVue"><span>▶ Lire les dernières vidéos</span></button></div>
         <div class="corps"><h3>Les dernières vidéos</h3><p>Le lecteur suit la chaîne : la vidéo la plus récente passe en premier.</p><a class="btn" href="https://www.youtube.com/@ExpliVue/videos">Voir sur YouTube</a></div>
       </article>
       <article class="carte">
-        <div class="lecteur"><img src="/img/ecluse-bateau.jpg" alt="Bateau jaune dans le sas d’une écluse" width="1080" height="720"><button type="button" data-lecture="a37LjLWbNmw" data-titre="Le film sur l’écluse"><span>▶ Lire le film sur l’écluse</span></button></div>
+        <div class="lecteur"><img src="/img/ecluse-bateau.webp" alt="Bateau jaune dans le sas d’une écluse" width="1080" height="720" loading="lazy"><button type="button" data-lecture="a37LjLWbNmw" data-titre="Le film sur l’écluse"><span>▶ Lire le film sur l’écluse</span></button></div>
         <div class="corps"><h3>L’écluse</h3><p>Comment une écluse fait-elle monter un bateau sans pompe ? Le film montre les deux portes, l’eau et le bateau. <a href="https://youtube.com/shorts/lTzDyH0YiJg">Le Short</a> pose la question en quelques secondes.</p><a class="btn" href="https://youtu.be/a37LjLWbNmw">Voir sur YouTube</a></div>
       </article>
     </div>
@@ -59,10 +61,11 @@
     <h2>À propos</h2>
     <p class="intro">Chaque capsule part d’une question concrète, montre ce qui se passe à l’intérieur et donne la réponse avec des mots simples.</p>
     <div class="tuiles">
-      <a class="tuile" href="/mission.html"><b>Mission, vision, valeurs</b><span>Ce qui guide ExpliVue.</span></a><div class="tuile" id="newton"><b>ExpliVue Newton</b><span>L’outil privé de gestion de la chaîne. Seul son propriétaire l’utilise. Avec son autorisation, Newton vérifie l’identité de la chaîne, consulte la visibilité et les compteurs de ses vidéos et peut importer les capsules produites pour ExpliVue. Les visiteurs n’ont aucun compte à créer.</span></div>
+      <a class="tuile" href="/mission.html"><b>Mission, vision, valeurs</b><span>Ce qui guide ExpliVue.</span></a>
       <a class="tuile" href="/confidentialite.html"><b>Confidentialité</b><span>Les données utilisées par Newton et par ce site.</span></a>
       <a class="tuile" href="/conditions.html"><b>Conditions</b><span>Les règles d’utilisation du site et de l’outil.</span></a>
       <a class="tuile" href="mailto:contact@explivue.ca"><b>Nous joindre</b><span>contact@explivue.ca</span></a>
+      <div class="tuile" id="newton"><b>ExpliVue Newton</b><span>L’outil privé de gestion de la chaîne. Seul son propriétaire l’utilise. Avec son autorisation, Newton vérifie l’identité de la chaîne, consulte la visibilité et les compteurs de ses vidéos et peut importer les capsules produites pour ExpliVue. Les visiteurs n’ont aucun compte à créer.</span></div>
     </div>
   </div></section>
 

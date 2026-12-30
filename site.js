@@ -57,7 +57,7 @@ document.querySelectorAll('[data-lecture]').forEach(function (b) {
     b.id = 'consent';
     b.setAttribute('role', 'dialog');
     b.setAttribute('aria-label', 'Préférences de témoins');
-    b.innerHTML = '<p>Nous aimerions mesurer les visites de ce site avec Google Analytics, sans publicité. L’acceptez-vous ? <a href="/confidentialite.html">Politique de confidentialité</a></p>' +
+    b.innerHTML = '<p>Nous aimerions mesurer les visites de ce site avec Google Analytics, sans publicité. L’acceptez-vous ? Moins de 14 ans : demandez à un parent. <a href="/confidentialite.html">Politique de confidentialité</a></p>' +
       '<div><button type="button" data-v="non">Refuser</button><button type="button" data-v="oui">Accepter</button></div>';
     b.addEventListener('click', function (e) {
       var v = e.target.getAttribute('data-v');
