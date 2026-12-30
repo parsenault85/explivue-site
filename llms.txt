@@ -1,0 +1,18 @@
+# ExpliVue
+
+> Chaîne YouTube de capsules animées qui expliquent les sciences et les mécanismes du quotidien, en français, pour toute la famille. Site officiel : https://explivue.ca/
+
+- Question de départ : « Comment ça marche ? »
+- Formats : un Short qui pose la question et un film qui montre le mécanisme en détail.
+- Vérification : au moins deux organismes indépendants par explication, erreurs corrigées visiblement.
+- Langue : français. L'anglais et l'espagnol sont envisagés.
+- Contact : contact@explivue.ca
+
+## Pages
+- [Accueil et vidéos](https://explivue.ca/)
+- [Mission, vision et valeurs](https://explivue.ca/mission.html)
+- [Politique de confidentialité](https://explivue.ca/confidentialite.html)
+- [Conditions d'utilisation](https://explivue.ca/conditions.html)
+
+## Chaîne
+- [YouTube @ExpliVue](https://www.youtube.com/@ExpliVue)

@@ -80,3 +80,14 @@ footer ul{list-style:none;margin:0;padding:0}
 footer li{padding:3px 0}
 footer .bas{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.18);padding-top:18px;color:#a9b7c5;font-size:14px}
 .tuiles.cinq{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.questions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px 40px;margin-top:24px}
+.questions h3{margin:0 0 6px;font-size:19px}
+.questions p{margin:0;color:var(--doux)}
+
+/* Bandeau de consentement (mesure d'audience) : les deux boutons ont le même poids */
+#consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:640px;margin:0 auto;background:#fff;color:var(--marine);border-top:3px solid var(--jaune);box-shadow:0 8px 30px rgba(0,0,0,.25);padding:16px 18px;display:grid;gap:12px;font-size:15px}
+#consent p{margin:0}
+#consent a{color:var(--marine)}
+#consent div{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+#consent button{font:inherit;font-weight:600;padding:9px 18px;border:1px solid var(--marine);background:var(--marine);color:#fff;border-radius:4px;cursor:pointer}
+.lien-consent{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
